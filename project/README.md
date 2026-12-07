@@ -1041,9 +1041,7 @@ configurations.
    with enough beans, the average slot in luck mode is close to
    (slot count - 1) / 2, or that luck mode and skill mode produce averages
    close to each other.  Since a statistical property needs enough beans, use
-   @InRange to guarantee a large bean count (for example, minInt = 500).  In
-   EXTRA_CREDIT.md, justify your tolerance so that a correct implementation
-   fails that property less than once in a million trials.
+   @InRange to guarantee a large bean count (for example, minInt = 500).
 
 1. Declare the InstanceType used by your tests as a single constant, so it can
    be switched in one place.  Every property must pass on
