@@ -938,9 +938,8 @@ Exercise 3.
 
 1. Write at least three feature files: one for advancing the machine in luck
    and skill modes, one for lowerHalf and upperHalf, and one for collect and
-   reset.  Together, they must contain at least 10 scenarios, including at
-   least one Scenario Outline with an Examples table of three or more rows and
-   at least one Background section.
+   reset.  Together, they must contain at least 10 scenarios and at least one
+   Background section.
 
 1. Write the scenarios in the language of the domain ("Given a machine with 5
    slots and 3 skilled beans"), not in terms of method calls.
@@ -951,11 +950,11 @@ Exercise 3.
 1. Keep the scenarios deterministic by seeding or mocking the Random objects,
    as BeanCounterLogicTest does.
 
-1. Declare the InstanceType used by your step definitions as a single constant,
-   so it can be switched in one place. Every scenario must check a meaningful
-   outcome (its Then steps assert specific results, such as slot counts or
-   remaining beans), and every scenario must pass on InstanceType.SOLUTION and
-   InstanceType.IMPL.
+1. Declare the InstanceType used by your step definitions as a single
+   constant, so it can be switched in one place.  Every scenario must check a
+   meaningful outcome (its Then steps assert specific results, such as slot
+   counts or remaining beans), and every scenario must pass on
+   InstanceType.SOLUTION and InstanceType.IMPL.
 
 ## CI Pipeline (Exercise 8 Part 1)
 
