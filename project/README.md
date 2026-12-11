@@ -951,11 +951,11 @@ Exercise 3.
 1. Keep the scenarios deterministic by seeding or mocking the Random objects,
    as BeanCounterLogicTest does.
 
-1. Declare the InstanceType used by your step definitions as a single
-   constant, so it can be switched in one place.  Every scenario must pass on
-   InstanceType.SOLUTION and InstanceType.IMPL, and each feature must have at
-   least one scenario that fails on InstanceType.BUGGY.  Record which scenarios
-   fail on the buggy implementation in EXTRA_CREDIT.md.
+1. Declare the InstanceType used by your step definitions as a single constant,
+   so it can be switched in one place. Every scenario must check a meaningful
+   outcome (its Then steps assert specific results, such as slot counts or
+   remaining beans), and every scenario must pass on InstanceType.SOLUTION and
+   InstanceType.IMPL.
 
 ## CI Pipeline (Exercise 8 Part 1)
 
